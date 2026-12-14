@@ -1,0 +1,16 @@
+# ESP-IDF
+**/build/
+**/managed_components/
+**/sdkconfig.old
+**/dependencies.lock
+
+# Python
+**/venv/
+**/__pycache__/
+**/*.pyc
+**/.DS_Store
+
+# Temporary files
+*.log
+.DS_Store.vscode/settings.json
+.vscode/
